@@ -49,13 +49,13 @@
       `cooldown_ended: "%prefix% ¡Tu cooldown ha terminado!"`
     `commands:`
       `help: |`
-        `%prefix% §eLista de comandos:`
-        `§7- /bhp help §f→ Muestra esta guía.`
-        `§7- /bhp give <ítem> <cantidad> [jugador] §f→ Da un ítem.`
-        `§7- /bhp get <ítem> §f→ Obtén un ítem.`
-        `§7- /bhp reset <jugador> §f→ Restablece la salud de un jugador.`
-        `§7- /bhp set <jugador> <corazones> §f→ Establece la salud de un jugador.`
-        `§7- /bhp reload §f→ Recarga la configuración.`
+       `%prefix% §eLista de comandos:`
+       `§7- /bhp help §f→ Muestra esta guía.`
+       `§7- /bhp give <ítem> <cantidad> [jugador] §f→ Da un ítem.`
+       `§7- /bhp get <ítem> §f→ Obtén un ítem.`
+       `§7- /bhp reset <jugador> §f→ Restablece la salud de un jugador.`
+       `§7- /bhp set <jugador> <corazones> §f→ Establece la salud de un jugador.`
+       `§7- /bhp reload §f→ Recarga la configuración.`
 
       `usage: "%prefix% Uso: /bhp [help|reload|give|get|reset|set] ..."`
       `config_reloaded: "%success% Configuración recargada con éxito."`
@@ -67,7 +67,7 @@
       `invalid_quantity: "%error% La cantidad debe ser un número."`
       `player_not_found: "%error% Jugador no encontrado."`
       `item_not_found: "%error% El ítem '%item%' no se encuentra."`
-      `item_given: "%success% Se ha dado %amount% de %item% a %player%."`
+      `item_given: ``"%success% Se ha dado %amount% de %item% a %player%."`
       `item_received: "%success% Has recibido %amount% de %item%."`
       `hearts_added: "%success% Se han añadido %hearts% corazones a %player%."`
       `health_reset_message: "%success% Se ha restablecido la salud de %player%."`
